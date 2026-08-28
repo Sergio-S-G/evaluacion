@@ -1,0 +1,9 @@
+@use "../abstracts" as *;
+
+// Estilos base del elemento body
+body {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  color: $color-text;
+  background-color: $color-bg;
+}

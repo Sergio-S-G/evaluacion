@@ -1,0 +1,6 @@
+// Reset ligero: elimina márgenes/padding por defecto y unifica el modelo de caja
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}

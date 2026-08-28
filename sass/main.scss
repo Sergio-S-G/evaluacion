@@ -1,0 +1,9 @@
+// main.scss: punto de entrada del patrón 7-1, importa las 7 carpetas en orden de dependencia
+
+@use 'abstracts';
+// @use 'vendors';
+@use 'base';
+@use 'layout';
+@use 'components';
+// @use 'pages';
+// @use 'themes';

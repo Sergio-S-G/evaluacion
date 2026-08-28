@@ -1,0 +1,58 @@
+@use "../abstracts" as *;
+
+// Formulario: columna vertical que agrupa todos los campos, con gap entre ellos
+.vehicle-form {
+  width: 100%;
+  max-width: 28rem;
+  background-color: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $border-radius;
+  padding: $spacing-lg;
+
+  @include flex-column($spacing-md);
+}
+
+// Grupo de campo individual: label encima del input, en columna
+.form-group {
+  @include flex-column($spacing-xs);
+}
+
+// Fila que empareja dos grupos de campo (marca y modelo) uno junto al otro
+.form-row {
+  @include flex-row($spacing-md);
+
+  .form-group {
+    flex: 1;
+  }
+}
+
+.form-label {
+  font-size: $font-size-label;
+  color: $color-text;
+}
+
+.form-input,
+.form-select {
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  color: $color-text;
+  border: 1px solid $color-border;
+  border-radius: $border-radius;
+  padding: $spacing-sm;
+}
+
+.btn-submit {
+  align-self: flex-start;
+  font-family: $font-family-base;
+  font-size: $font-size-base;
+  color: $color-white;
+  background-color: $color-primary;
+  border: none;
+  border-radius: $border-radius;
+  padding: $spacing-sm $spacing-lg;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $color-primary-dark;
+  }
+}

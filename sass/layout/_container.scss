@@ -1,0 +1,8 @@
+@use "../abstracts" as *;
+
+// Contenedor de página: centra el formulario en el viewport con Flexbox
+.form-container {
+  min-height: 100vh;
+
+  @include flex-center;
+}

@@ -1,0 +1,20 @@
+// Centra su contenido en ambos ejes con Flexbox
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// Apila elementos en columna con un espacio (gap) entre ellos
+@mixin flex-column($gap: 0) {
+  display: flex;
+  flex-direction: column;
+  gap: $gap;
+}
+
+// Coloca elementos en fila con un espacio (gap) entre ellos
+@mixin flex-row($gap: 0) {
+  display: flex;
+  flex-direction: row;
+  gap: $gap;
+}
