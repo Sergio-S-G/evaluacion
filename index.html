@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Datos de vehículo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="form-container">
+    <form class="vehicle-form">
+      <div class="form-group">
+        <label class="form-label" for="matricula">Matrícula</label>
+        <input class="form-input" type="text" id="matricula" name="matricula" required>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label" for="marca">Marca</label>
+          <input class="form-input" type="text" id="marca" name="marca" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="modelo">Modelo</label>
+          <input class="form-input" type="text" id="modelo" name="modelo" required>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="anio">Año</label>
+        <input class="form-input" type="number" id="anio" name="anio" min="1900" max="2100">
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="color">Color</label>
+        <input class="form-input" type="text" id="color" name="color">
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="combustible">Combustible</label>
+        <select class="form-select" id="combustible" name="combustible">
+          <option value="gasolina">Gasolina</option>
+          <option value="diesel">Diésel</option>
+          <option value="hibrido">Híbrido</option>
+          <option value="electrico">Eléctrico</option>
+        </select>
+      </div>
+
+      <button class="btn-submit" type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

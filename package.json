@@ -1,0 +1,25 @@
+{
+  "name": "evaluacion",
+  "version": "1.0.0",
+  "description": "Formulario de datos de vehículo con Sass (patrón 7-1), Flexbox y Express. Actividad de tecnologías web.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sergio-S-G/evaluacion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Sergio-S-G/evaluacion/issues"
+  },
+  "homepage": "https://github.com/Sergio-S-G/evaluacion#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
